@@ -1,0 +1,2002 @@
+[
+  {
+    "transactionId": "T001",
+    "customerId": "C001",
+    "customerName": "Alice Martin",
+    "purchaseDate": "2026-03-01",
+    "productPurchased": "Wireless Mouse",
+    "price": 20.3
+  },
+  {
+    "transactionId": "T002",
+    "customerId": "C002",
+    "customerName": "Bob Sharma",
+    "purchaseDate": "2026-03-01",
+    "productPurchased": "Mechanical Keyboard",
+    "price": 70.61
+  },
+  {
+    "transactionId": "T003",
+    "customerId": "C003",
+    "customerName": "Carol Zhang",
+    "purchaseDate": "2026-03-01",
+    "productPurchased": "USB-C Hub",
+    "price": 25.92
+  },
+  {
+    "transactionId": "T004",
+    "customerId": "C004",
+    "customerName": "David Osei",
+    "purchaseDate": "2026-03-02",
+    "productPurchased": "Laptop Stand",
+    "price": 31.23
+  },
+  {
+    "transactionId": "T005",
+    "customerId": "C005",
+    "customerName": "Emma Clarke",
+    "purchaseDate": "2026-03-02",
+    "productPurchased": "Webcam",
+    "price": 41.54
+  },
+  {
+    "transactionId": "T006",
+    "customerId": "C006",
+    "customerName": "Felipe Santos",
+    "purchaseDate": "2026-03-02",
+    "productPurchased": "Noise Cancelling Headphones",
+    "price": 81.85
+  },
+  {
+    "transactionId": "T007",
+    "customerId": "C007",
+    "customerName": "Gina Patel",
+    "purchaseDate": "2026-03-03",
+    "productPurchased": "Monitor",
+    "price": 132.16
+  },
+  {
+    "transactionId": "T008",
+    "customerId": "C008",
+    "customerName": "Henry Lee",
+    "purchaseDate": "2026-03-03",
+    "productPurchased": "Cable Management Kit",
+    "price": 15.47
+  },
+  {
+    "transactionId": "T009",
+    "customerId": "C009",
+    "customerName": "Isabel Cole",
+    "purchaseDate": "2026-03-03",
+    "productPurchased": "Portable SSD",
+    "price": 62.78
+  },
+  {
+    "transactionId": "T010",
+    "customerId": "C010",
+    "customerName": "Jacob Flynn",
+    "purchaseDate": "2026-03-04",
+    "productPurchased": "Gaming Mouse Pad",
+    "price": 18.09
+  },
+  {
+    "transactionId": "T011",
+    "customerId": "C011",
+    "customerName": "Katrina Novak",
+    "purchaseDate": "2026-03-04",
+    "productPurchased": "Desk Lamp",
+    "price": 23.4
+  },
+  {
+    "transactionId": "T012",
+    "customerId": "C012",
+    "customerName": "Liam Brooks",
+    "purchaseDate": "2026-03-05",
+    "productPurchased": "Ergonomic Mouse",
+    "price": 28.71
+  },
+  {
+    "transactionId": "T013",
+    "customerId": "C013",
+    "customerName": "Maya Rivera",
+    "purchaseDate": "2026-03-05",
+    "productPurchased": "Laptop Sleeve",
+    "price": 21.02
+  },
+  {
+    "transactionId": "T014",
+    "customerId": "C014",
+    "customerName": "Noah Kim",
+    "purchaseDate": "2026-03-05",
+    "productPurchased": "Surge Protector",
+    "price": 23.33
+  },
+  {
+    "transactionId": "T015",
+    "customerId": "C015",
+    "customerName": "Olivia Grant",
+    "purchaseDate": "2026-03-06",
+    "productPurchased": "Bluetooth Speaker",
+    "price": 34.64
+  },
+  {
+    "transactionId": "T016",
+    "customerId": "C016",
+    "customerName": "Paul Chen",
+    "purchaseDate": "2026-03-06",
+    "productPurchased": "Wireless Charger",
+    "price": 24.95
+  },
+  {
+    "transactionId": "T017",
+    "customerId": "C017",
+    "customerName": "Quinn Reid",
+    "purchaseDate": "2026-03-06",
+    "productPurchased": "Docking Station",
+    "price": 85.26
+  },
+  {
+    "transactionId": "T018",
+    "customerId": "C018",
+    "customerName": "Rina Shah",
+    "purchaseDate": "2026-03-07",
+    "productPurchased": "Keyboard Wrist Rest",
+    "price": 18.57
+  },
+  {
+    "transactionId": "T019",
+    "customerId": "C019",
+    "customerName": "Sam Torres",
+    "purchaseDate": "2026-03-07",
+    "productPurchased": "Headset Stand",
+    "price": 20.88
+  },
+  {
+    "transactionId": "T020",
+    "customerId": "C020",
+    "customerName": "Tara Bennett",
+    "purchaseDate": "2026-03-08",
+    "productPurchased": "Laptop Cooling Pad",
+    "price": 31.19
+  },
+  {
+    "transactionId": "T021",
+    "customerId": "C001",
+    "customerName": "Alice Martin",
+    "purchaseDate": "2026-03-08",
+    "productPurchased": "Wireless Mouse",
+    "price": 26.5
+  },
+  {
+    "transactionId": "T022",
+    "customerId": "C002",
+    "customerName": "Bob Sharma",
+    "purchaseDate": "2026-03-08",
+    "productPurchased": "Mechanical Keyboard",
+    "price": 76.81
+  },
+  {
+    "transactionId": "T023",
+    "customerId": "C003",
+    "customerName": "Carol Zhang",
+    "purchaseDate": "2026-03-09",
+    "productPurchased": "USB-C Hub",
+    "price": 32.12
+  },
+  {
+    "transactionId": "T024",
+    "customerId": "C004",
+    "customerName": "David Osei",
+    "purchaseDate": "2026-03-09",
+    "productPurchased": "Laptop Stand",
+    "price": 37.43
+  },
+  {
+    "transactionId": "T025",
+    "customerId": "C005",
+    "customerName": "Emma Clarke",
+    "purchaseDate": "2026-03-09",
+    "productPurchased": "Webcam",
+    "price": 47.74
+  },
+  {
+    "transactionId": "T026",
+    "customerId": "C006",
+    "customerName": "Felipe Santos",
+    "purchaseDate": "2026-03-10",
+    "productPurchased": "Noise Cancelling Headphones",
+    "price": 88.05
+  },
+  {
+    "transactionId": "T027",
+    "customerId": "C007",
+    "customerName": "Gina Patel",
+    "purchaseDate": "2026-03-10",
+    "productPurchased": "Monitor",
+    "price": 138.36
+  },
+  {
+    "transactionId": "T028",
+    "customerId": "C008",
+    "customerName": "Henry Lee",
+    "purchaseDate": "2026-03-11",
+    "productPurchased": "Cable Management Kit",
+    "price": 21.67
+  },
+  {
+    "transactionId": "T029",
+    "customerId": "C009",
+    "customerName": "Isabel Cole",
+    "purchaseDate": "2026-03-11",
+    "productPurchased": "Portable SSD",
+    "price": 68.98
+  },
+  {
+    "transactionId": "T030",
+    "customerId": "C010",
+    "customerName": "Jacob Flynn",
+    "purchaseDate": "2026-03-11",
+    "productPurchased": "Gaming Mouse Pad",
+    "price": 24.29
+  },
+  {
+    "transactionId": "T031",
+    "customerId": "C011",
+    "customerName": "Katrina Novak",
+    "purchaseDate": "2026-03-12",
+    "productPurchased": "Desk Lamp",
+    "price": 29.6
+  },
+  {
+    "transactionId": "T032",
+    "customerId": "C012",
+    "customerName": "Liam Brooks",
+    "purchaseDate": "2026-03-12",
+    "productPurchased": "Ergonomic Mouse",
+    "price": 34.91
+  },
+  {
+    "transactionId": "T033",
+    "customerId": "C013",
+    "customerName": "Maya Rivera",
+    "purchaseDate": "2026-03-12",
+    "productPurchased": "Laptop Sleeve",
+    "price": 27.22
+  },
+  {
+    "transactionId": "T034",
+    "customerId": "C014",
+    "customerName": "Noah Kim",
+    "purchaseDate": "2026-03-13",
+    "productPurchased": "Surge Protector",
+    "price": 29.53
+  },
+  {
+    "transactionId": "T035",
+    "customerId": "C015",
+    "customerName": "Olivia Grant",
+    "purchaseDate": "2026-03-13",
+    "productPurchased": "Bluetooth Speaker",
+    "price": 40.84
+  },
+  {
+    "transactionId": "T036",
+    "customerId": "C016",
+    "customerName": "Paul Chen",
+    "purchaseDate": "2026-03-14",
+    "productPurchased": "Wireless Charger",
+    "price": 31.15
+  },
+  {
+    "transactionId": "T037",
+    "customerId": "C017",
+    "customerName": "Quinn Reid",
+    "purchaseDate": "2026-03-14",
+    "productPurchased": "Docking Station",
+    "price": 91.46
+  },
+  {
+    "transactionId": "T038",
+    "customerId": "C018",
+    "customerName": "Rina Shah",
+    "purchaseDate": "2026-03-14",
+    "productPurchased": "Keyboard Wrist Rest",
+    "price": 24.77
+  },
+  {
+    "transactionId": "T039",
+    "customerId": "C019",
+    "customerName": "Sam Torres",
+    "purchaseDate": "2026-03-15",
+    "productPurchased": "Headset Stand",
+    "price": 27.08
+  },
+  {
+    "transactionId": "T040",
+    "customerId": "C020",
+    "customerName": "Tara Bennett",
+    "purchaseDate": "2026-03-15",
+    "productPurchased": "Laptop Cooling Pad",
+    "price": 37.39
+  },
+  {
+    "transactionId": "T041",
+    "customerId": "C001",
+    "customerName": "Alice Martin",
+    "purchaseDate": "2026-03-15",
+    "productPurchased": "Wireless Mouse",
+    "price": 32.7
+  },
+  {
+    "transactionId": "T042",
+    "customerId": "C002",
+    "customerName": "Bob Sharma",
+    "purchaseDate": "2026-03-16",
+    "productPurchased": "Mechanical Keyboard",
+    "price": 83.01
+  },
+  {
+    "transactionId": "T043",
+    "customerId": "C003",
+    "customerName": "Carol Zhang",
+    "purchaseDate": "2026-03-16",
+    "productPurchased": "USB-C Hub",
+    "price": 38.32
+  },
+  {
+    "transactionId": "T044",
+    "customerId": "C004",
+    "customerName": "David Osei",
+    "purchaseDate": "2026-03-17",
+    "productPurchased": "Laptop Stand",
+    "price": 43.63
+  },
+  {
+    "transactionId": "T045",
+    "customerId": "C005",
+    "customerName": "Emma Clarke",
+    "purchaseDate": "2026-03-17",
+    "productPurchased": "Webcam",
+    "price": 53.94
+  },
+  {
+    "transactionId": "T046",
+    "customerId": "C006",
+    "customerName": "Felipe Santos",
+    "purchaseDate": "2026-03-17",
+    "productPurchased": "Noise Cancelling Headphones",
+    "price": 94.25
+  },
+  {
+    "transactionId": "T047",
+    "customerId": "C007",
+    "customerName": "Gina Patel",
+    "purchaseDate": "2026-03-18",
+    "productPurchased": "Monitor",
+    "price": 144.56
+  },
+  {
+    "transactionId": "T048",
+    "customerId": "C008",
+    "customerName": "Henry Lee",
+    "purchaseDate": "2026-03-18",
+    "productPurchased": "Cable Management Kit",
+    "price": 27.87
+  },
+  {
+    "transactionId": "T049",
+    "customerId": "C009",
+    "customerName": "Isabel Cole",
+    "purchaseDate": "2026-03-18",
+    "productPurchased": "Portable SSD",
+    "price": 75.18
+  },
+  {
+    "transactionId": "T050",
+    "customerId": "C010",
+    "customerName": "Jacob Flynn",
+    "purchaseDate": "2026-03-19",
+    "productPurchased": "Gaming Mouse Pad",
+    "price": 30.49
+  },
+  {
+    "transactionId": "T051",
+    "customerId": "C011",
+    "customerName": "Katrina Novak",
+    "purchaseDate": "2026-03-19",
+    "productPurchased": "Desk Lamp",
+    "price": 35.8
+  },
+  {
+    "transactionId": "T052",
+    "customerId": "C012",
+    "customerName": "Liam Brooks",
+    "purchaseDate": "2026-03-20",
+    "productPurchased": "Ergonomic Mouse",
+    "price": 41.11
+  },
+  {
+    "transactionId": "T053",
+    "customerId": "C013",
+    "customerName": "Maya Rivera",
+    "purchaseDate": "2026-03-20",
+    "productPurchased": "Laptop Sleeve",
+    "price": 33.42
+  },
+  {
+    "transactionId": "T054",
+    "customerId": "C014",
+    "customerName": "Noah Kim",
+    "purchaseDate": "2026-03-20",
+    "productPurchased": "Surge Protector",
+    "price": 35.73
+  },
+  {
+    "transactionId": "T055",
+    "customerId": "C015",
+    "customerName": "Olivia Grant",
+    "purchaseDate": "2026-03-21",
+    "productPurchased": "Bluetooth Speaker",
+    "price": 47.04
+  },
+  {
+    "transactionId": "T056",
+    "customerId": "C016",
+    "customerName": "Paul Chen",
+    "purchaseDate": "2026-03-21",
+    "productPurchased": "Wireless Charger",
+    "price": 37.35
+  },
+  {
+    "transactionId": "T057",
+    "customerId": "C017",
+    "customerName": "Quinn Reid",
+    "purchaseDate": "2026-03-21",
+    "productPurchased": "Docking Station",
+    "price": 97.66
+  },
+  {
+    "transactionId": "T058",
+    "customerId": "C018",
+    "customerName": "Rina Shah",
+    "purchaseDate": "2026-03-22",
+    "productPurchased": "Keyboard Wrist Rest",
+    "price": 13.96
+  },
+  {
+    "transactionId": "T059",
+    "customerId": "C019",
+    "customerName": "Sam Torres",
+    "purchaseDate": "2026-03-22",
+    "productPurchased": "Headset Stand",
+    "price": 33.28
+  },
+  {
+    "transactionId": "T060",
+    "customerId": "C020",
+    "customerName": "Tara Bennett",
+    "purchaseDate": "2026-03-23",
+    "productPurchased": "Laptop Cooling Pad",
+    "price": 43.59
+  },
+  {
+    "transactionId": "T061",
+    "customerId": "C001",
+    "customerName": "Alice Martin",
+    "purchaseDate": "2026-03-23",
+    "productPurchased": "Wireless Mouse",
+    "price": 38.9
+  },
+  {
+    "transactionId": "T062",
+    "customerId": "C002",
+    "customerName": "Bob Sharma",
+    "purchaseDate": "2026-03-23",
+    "productPurchased": "Mechanical Keyboard",
+    "price": 89.21
+  },
+  {
+    "transactionId": "T063",
+    "customerId": "C003",
+    "customerName": "Carol Zhang",
+    "purchaseDate": "2026-03-24",
+    "productPurchased": "USB-C Hub",
+    "price": 44.52
+  },
+  {
+    "transactionId": "T064",
+    "customerId": "C004",
+    "customerName": "David Osei",
+    "purchaseDate": "2026-03-24",
+    "productPurchased": "Laptop Stand",
+    "price": 49.83
+  },
+  {
+    "transactionId": "T065",
+    "customerId": "C005",
+    "customerName": "Emma Clarke",
+    "purchaseDate": "2026-03-24",
+    "productPurchased": "Webcam",
+    "price": 60.14
+  },
+  {
+    "transactionId": "T066",
+    "customerId": "C006",
+    "customerName": "Felipe Santos",
+    "purchaseDate": "2026-03-25",
+    "productPurchased": "Noise Cancelling Headphones",
+    "price": 100.45
+  },
+  {
+    "transactionId": "T067",
+    "customerId": "C007",
+    "customerName": "Gina Patel",
+    "purchaseDate": "2026-03-25",
+    "productPurchased": "Monitor",
+    "price": 150.76
+  },
+  {
+    "transactionId": "T068",
+    "customerId": "C008",
+    "customerName": "Henry Lee",
+    "purchaseDate": "2026-03-26",
+    "productPurchased": "Cable Management Kit",
+    "price": 34.07
+  },
+  {
+    "transactionId": "T069",
+    "customerId": "C009",
+    "customerName": "Isabel Cole",
+    "purchaseDate": "2026-03-26",
+    "productPurchased": "Portable SSD",
+    "price": 81.38
+  },
+  {
+    "transactionId": "T070",
+    "customerId": "C010",
+    "customerName": "Jacob Flynn",
+    "purchaseDate": "2026-03-26",
+    "productPurchased": "Gaming Mouse Pad",
+    "price": 16.68
+  },
+  {
+    "transactionId": "T071",
+    "customerId": "C011",
+    "customerName": "Katrina Novak",
+    "purchaseDate": "2026-03-27",
+    "productPurchased": "Desk Lamp",
+    "price": 42.0
+  },
+  {
+    "transactionId": "T072",
+    "customerId": "C012",
+    "customerName": "Liam Brooks",
+    "purchaseDate": "2026-03-27",
+    "productPurchased": "Ergonomic Mouse",
+    "price": 47.31
+  },
+  {
+    "transactionId": "T073",
+    "customerId": "C013",
+    "customerName": "Maya Rivera",
+    "purchaseDate": "2026-03-27",
+    "productPurchased": "Laptop Sleeve",
+    "price": 39.62
+  },
+  {
+    "transactionId": "T074",
+    "customerId": "C014",
+    "customerName": "Noah Kim",
+    "purchaseDate": "2026-03-28",
+    "productPurchased": "Surge Protector",
+    "price": 41.93
+  },
+  {
+    "transactionId": "T075",
+    "customerId": "C015",
+    "customerName": "Olivia Grant",
+    "purchaseDate": "2026-03-28",
+    "productPurchased": "Bluetooth Speaker",
+    "price": 53.24
+  },
+  {
+    "transactionId": "T076",
+    "customerId": "C016",
+    "customerName": "Paul Chen",
+    "purchaseDate": "2026-03-29",
+    "productPurchased": "Wireless Charger",
+    "price": 43.55
+  },
+  {
+    "transactionId": "T077",
+    "customerId": "C017",
+    "customerName": "Quinn Reid",
+    "purchaseDate": "2026-03-29",
+    "productPurchased": "Docking Station",
+    "price": 103.86
+  },
+  {
+    "transactionId": "T078",
+    "customerId": "C018",
+    "customerName": "Rina Shah",
+    "purchaseDate": "2026-03-29",
+    "productPurchased": "Keyboard Wrist Rest",
+    "price": 20.16
+  },
+  {
+    "transactionId": "T079",
+    "customerId": "C019",
+    "customerName": "Sam Torres",
+    "purchaseDate": "2026-03-30",
+    "productPurchased": "Headset Stand",
+    "price": 39.48
+  },
+  {
+    "transactionId": "T080",
+    "customerId": "C020",
+    "customerName": "Tara Bennett",
+    "purchaseDate": "2026-03-30",
+    "productPurchased": "Laptop Cooling Pad",
+    "price": 49.79
+  },
+  {
+    "transactionId": "T081",
+    "customerId": "C001",
+    "customerName": "Alice Martin",
+    "purchaseDate": "2026-03-30",
+    "productPurchased": "Wireless Mouse",
+    "price": 45.1
+  },
+  {
+    "transactionId": "T082",
+    "customerId": "C002",
+    "customerName": "Bob Sharma",
+    "purchaseDate": "2026-03-31",
+    "productPurchased": "Mechanical Keyboard",
+    "price": 95.41
+  },
+  {
+    "transactionId": "T083",
+    "customerId": "C003",
+    "customerName": "Carol Zhang",
+    "purchaseDate": "2026-03-31",
+    "productPurchased": "USB-C Hub",
+    "price": 50.72
+  },
+  {
+    "transactionId": "T084",
+    "customerId": "C004",
+    "customerName": "David Osei",
+    "purchaseDate": "2026-04-01",
+    "productPurchased": "Laptop Stand",
+    "price": 56.03
+  },
+  {
+    "transactionId": "T085",
+    "customerId": "C005",
+    "customerName": "Emma Clarke",
+    "purchaseDate": "2026-04-01",
+    "productPurchased": "Webcam",
+    "price": 66.34
+  },
+  {
+    "transactionId": "T086",
+    "customerId": "C006",
+    "customerName": "Felipe Santos",
+    "purchaseDate": "2026-04-01",
+    "productPurchased": "Noise Cancelling Headphones",
+    "price": 106.65
+  },
+  {
+    "transactionId": "T087",
+    "customerId": "C007",
+    "customerName": "Gina Patel",
+    "purchaseDate": "2026-04-02",
+    "productPurchased": "Monitor",
+    "price": 156.96
+  },
+  {
+    "transactionId": "T088",
+    "customerId": "C008",
+    "customerName": "Henry Lee",
+    "purchaseDate": "2026-04-02",
+    "productPurchased": "Cable Management Kit",
+    "price": 13.26
+  },
+  {
+    "transactionId": "T089",
+    "customerId": "C009",
+    "customerName": "Isabel Cole",
+    "purchaseDate": "2026-04-02",
+    "productPurchased": "Portable SSD",
+    "price": 87.58
+  },
+  {
+    "transactionId": "T090",
+    "customerId": "C010",
+    "customerName": "Jacob Flynn",
+    "purchaseDate": "2026-04-03",
+    "productPurchased": "Gaming Mouse Pad",
+    "price": 22.88
+  },
+  {
+    "transactionId": "T091",
+    "customerId": "C011",
+    "customerName": "Katrina Novak",
+    "purchaseDate": "2026-04-03",
+    "productPurchased": "Desk Lamp",
+    "price": 48.2
+  },
+  {
+    "transactionId": "T092",
+    "customerId": "C012",
+    "customerName": "Liam Brooks",
+    "purchaseDate": "2026-04-03",
+    "productPurchased": "Ergonomic Mouse",
+    "price": 53.51
+  },
+  {
+    "transactionId": "T093",
+    "customerId": "C013",
+    "customerName": "Maya Rivera",
+    "purchaseDate": "2026-04-04",
+    "productPurchased": "Laptop Sleeve",
+    "price": 45.82
+  },
+  {
+    "transactionId": "T094",
+    "customerId": "C014",
+    "customerName": "Noah Kim",
+    "purchaseDate": "2026-04-04",
+    "productPurchased": "Surge Protector",
+    "price": 48.13
+  },
+  {
+    "transactionId": "T095",
+    "customerId": "C015",
+    "customerName": "Olivia Grant",
+    "purchaseDate": "2026-04-04",
+    "productPurchased": "Bluetooth Speaker",
+    "price": 59.44
+  },
+  {
+    "transactionId": "T096",
+    "customerId": "C016",
+    "customerName": "Paul Chen",
+    "purchaseDate": "2026-04-05",
+    "productPurchased": "Wireless Charger",
+    "price": 49.75
+  },
+  {
+    "transactionId": "T097",
+    "customerId": "C017",
+    "customerName": "Quinn Reid",
+    "purchaseDate": "2026-04-05",
+    "productPurchased": "Docking Station",
+    "price": 110.06
+  },
+  {
+    "transactionId": "T098",
+    "customerId": "C018",
+    "customerName": "Rina Shah",
+    "purchaseDate": "2026-04-06",
+    "productPurchased": "Keyboard Wrist Rest",
+    "price": 26.36
+  },
+  {
+    "transactionId": "T099",
+    "customerId": "C019",
+    "customerName": "Sam Torres",
+    "purchaseDate": "2026-04-06",
+    "productPurchased": "Headset Stand",
+    "price": 20.67
+  },
+  {
+    "transactionId": "T100",
+    "customerId": "C020",
+    "customerName": "Tara Bennett",
+    "purchaseDate": "2026-04-06",
+    "productPurchased": "Laptop Cooling Pad",
+    "price": 55.99
+  },
+  {
+    "transactionId": "T101",
+    "customerId": "C001",
+    "customerName": "Alice Martin",
+    "purchaseDate": "2026-04-07",
+    "productPurchased": "Wireless Mouse",
+    "price": 51.3
+  },
+  {
+    "transactionId": "T102",
+    "customerId": "C002",
+    "customerName": "Bob Sharma",
+    "purchaseDate": "2026-04-07",
+    "productPurchased": "Mechanical Keyboard",
+    "price": 101.61
+  },
+  {
+    "transactionId": "T103",
+    "customerId": "C003",
+    "customerName": "Carol Zhang",
+    "purchaseDate": "2026-04-07",
+    "productPurchased": "USB-C Hub",
+    "price": 56.92
+  },
+  {
+    "transactionId": "T104",
+    "customerId": "C004",
+    "customerName": "David Osei",
+    "purchaseDate": "2026-04-08",
+    "productPurchased": "Laptop Stand",
+    "price": 62.23
+  },
+  {
+    "transactionId": "T105",
+    "customerId": "C005",
+    "customerName": "Emma Clarke",
+    "purchaseDate": "2026-04-08",
+    "productPurchased": "Webcam",
+    "price": 72.54
+  },
+  {
+    "transactionId": "T106",
+    "customerId": "C006",
+    "customerName": "Felipe Santos",
+    "purchaseDate": "2026-04-08",
+    "productPurchased": "Noise Cancelling Headphones",
+    "price": 112.85
+  },
+  {
+    "transactionId": "T107",
+    "customerId": "C007",
+    "customerName": "Gina Patel",
+    "purchaseDate": "2026-04-09",
+    "productPurchased": "Monitor",
+    "price": 163.16
+  },
+  {
+    "transactionId": "T108",
+    "customerId": "C008",
+    "customerName": "Henry Lee",
+    "purchaseDate": "2026-04-09",
+    "productPurchased": "Cable Management Kit",
+    "price": 19.46
+  },
+  {
+    "transactionId": "T109",
+    "customerId": "C009",
+    "customerName": "Isabel Cole",
+    "purchaseDate": "2026-04-09",
+    "productPurchased": "Portable SSD",
+    "price": 93.78
+  },
+  {
+    "transactionId": "T110",
+    "customerId": "C010",
+    "customerName": "Jacob Flynn",
+    "purchaseDate": "2026-04-10",
+    "productPurchased": "Gaming Mouse Pad",
+    "price": 29.08
+  },
+  {
+    "transactionId": "T111",
+    "customerId": "C011",
+    "customerName": "Katrina Novak",
+    "purchaseDate": "2026-04-10",
+    "productPurchased": "Desk Lamp",
+    "price": 54.4
+  },
+  {
+    "transactionId": "T112",
+    "customerId": "C012",
+    "customerName": "Liam Brooks",
+    "purchaseDate": "2026-04-11",
+    "productPurchased": "Ergonomic Mouse",
+    "price": 59.71
+  },
+  {
+    "transactionId": "T113",
+    "customerId": "C013",
+    "customerName": "Maya Rivera",
+    "purchaseDate": "2026-04-11",
+    "productPurchased": "Laptop Sleeve",
+    "price": 19.01
+  },
+  {
+    "transactionId": "T114",
+    "customerId": "C014",
+    "customerName": "Noah Kim",
+    "purchaseDate": "2026-04-11",
+    "productPurchased": "Surge Protector",
+    "price": 23.32
+  },
+  {
+    "transactionId": "T115",
+    "customerId": "C015",
+    "customerName": "Olivia Grant",
+    "purchaseDate": "2026-04-12",
+    "productPurchased": "Bluetooth Speaker",
+    "price": 65.64
+  },
+  {
+    "transactionId": "T116",
+    "customerId": "C016",
+    "customerName": "Paul Chen",
+    "purchaseDate": "2026-04-12",
+    "productPurchased": "Wireless Charger",
+    "price": 25.94
+  },
+  {
+    "transactionId": "T117",
+    "customerId": "C017",
+    "customerName": "Quinn Reid",
+    "purchaseDate": "2026-04-12",
+    "productPurchased": "Docking Station",
+    "price": 116.26
+  },
+  {
+    "transactionId": "T118",
+    "customerId": "C018",
+    "customerName": "Rina Shah",
+    "purchaseDate": "2026-04-13",
+    "productPurchased": "Keyboard Wrist Rest",
+    "price": 15.55
+  },
+  {
+    "transactionId": "T119",
+    "customerId": "C019",
+    "customerName": "Sam Torres",
+    "purchaseDate": "2026-04-13",
+    "productPurchased": "Headset Stand",
+    "price": 26.87
+  },
+  {
+    "transactionId": "T120",
+    "customerId": "C020",
+    "customerName": "Tara Bennett",
+    "purchaseDate": "2026-04-13",
+    "productPurchased": "Laptop Cooling Pad",
+    "price": 62.19
+  },
+  {
+    "transactionId": "T121",
+    "customerId": "C001",
+    "customerName": "Alice Martin",
+    "purchaseDate": "2026-04-14",
+    "productPurchased": "Wireless Mouse",
+    "price": 57.5
+  },
+  {
+    "transactionId": "T122",
+    "customerId": "C002",
+    "customerName": "Bob Sharma",
+    "purchaseDate": "2026-04-14",
+    "productPurchased": "Mechanical Keyboard",
+    "price": 107.81
+  },
+  {
+    "transactionId": "T123",
+    "customerId": "C003",
+    "customerName": "Carol Zhang",
+    "purchaseDate": "2026-04-14",
+    "productPurchased": "USB-C Hub",
+    "price": 63.12
+  },
+  {
+    "transactionId": "T124",
+    "customerId": "C004",
+    "customerName": "David Osei",
+    "purchaseDate": "2026-04-15",
+    "productPurchased": "Laptop Stand",
+    "price": 68.43
+  },
+  {
+    "transactionId": "T125",
+    "customerId": "C005",
+    "customerName": "Emma Clarke",
+    "purchaseDate": "2026-04-15",
+    "productPurchased": "Webcam",
+    "price": 78.74
+  },
+  {
+    "transactionId": "T126",
+    "customerId": "C006",
+    "customerName": "Felipe Santos",
+    "purchaseDate": "2026-04-16",
+    "productPurchased": "Noise Cancelling Headphones",
+    "price": 119.05
+  },
+  {
+    "transactionId": "T127",
+    "customerId": "C007",
+    "customerName": "Gina Patel",
+    "purchaseDate": "2026-04-16",
+    "productPurchased": "Monitor",
+    "price": 169.36
+  },
+  {
+    "transactionId": "T128",
+    "customerId": "C008",
+    "customerName": "Henry Lee",
+    "purchaseDate": "2026-04-16",
+    "productPurchased": "Cable Management Kit",
+    "price": 25.66
+  },
+  {
+    "transactionId": "T129",
+    "customerId": "C009",
+    "customerName": "Isabel Cole",
+    "purchaseDate": "2026-04-17",
+    "productPurchased": "Portable SSD",
+    "price": 99.98
+  },
+  {
+    "transactionId": "T130",
+    "customerId": "C010",
+    "customerName": "Jacob Flynn",
+    "purchaseDate": "2026-04-17",
+    "productPurchased": "Gaming Mouse Pad",
+    "price": 15.27
+  },
+  {
+    "transactionId": "T131",
+    "customerId": "C011",
+    "customerName": "Katrina Novak",
+    "purchaseDate": "2026-04-17",
+    "productPurchased": "Desk Lamp",
+    "price": 60.6
+  },
+  {
+    "transactionId": "T132",
+    "customerId": "C012",
+    "customerName": "Liam Brooks",
+    "purchaseDate": "2026-04-18",
+    "productPurchased": "Ergonomic Mouse",
+    "price": 65.91
+  },
+  {
+    "transactionId": "T133",
+    "customerId": "C013",
+    "customerName": "Maya Rivera",
+    "purchaseDate": "2026-04-18",
+    "productPurchased": "Laptop Sleeve",
+    "price": 25.21
+  },
+  {
+    "transactionId": "T134",
+    "customerId": "C014",
+    "customerName": "Noah Kim",
+    "purchaseDate": "2026-04-18",
+    "productPurchased": "Surge Protector",
+    "price": 29.52
+  },
+  {
+    "transactionId": "T135",
+    "customerId": "C015",
+    "customerName": "Olivia Grant",
+    "purchaseDate": "2026-04-19",
+    "productPurchased": "Bluetooth Speaker",
+    "price": 71.84
+  },
+  {
+    "transactionId": "T136",
+    "customerId": "C016",
+    "customerName": "Paul Chen",
+    "purchaseDate": "2026-04-19",
+    "productPurchased": "Wireless Charger",
+    "price": 32.14
+  },
+  {
+    "transactionId": "T137",
+    "customerId": "C017",
+    "customerName": "Quinn Reid",
+    "purchaseDate": "2026-04-19",
+    "productPurchased": "Docking Station",
+    "price": 122.46
+  },
+  {
+    "transactionId": "T138",
+    "customerId": "C018",
+    "customerName": "Rina Shah",
+    "purchaseDate": "2026-04-20",
+    "productPurchased": "Keyboard Wrist Rest",
+    "price": 21.75
+  },
+  {
+    "transactionId": "T139",
+    "customerId": "C019",
+    "customerName": "Sam Torres",
+    "purchaseDate": "2026-04-20",
+    "productPurchased": "Headset Stand",
+    "price": 33.07
+  },
+  {
+    "transactionId": "T140",
+    "customerId": "C020",
+    "customerName": "Tara Bennett",
+    "purchaseDate": "2026-04-21",
+    "productPurchased": "Laptop Cooling Pad",
+    "price": 68.39
+  },
+  {
+    "transactionId": "T141",
+    "customerId": "C001",
+    "customerName": "Alice Martin",
+    "purchaseDate": "2026-04-21",
+    "productPurchased": "Wireless Mouse",
+    "price": 63.7
+  },
+  {
+    "transactionId": "T142",
+    "customerId": "C002",
+    "customerName": "Bob Sharma",
+    "purchaseDate": "2026-04-21",
+    "productPurchased": "Mechanical Keyboard",
+    "price": 114.01
+  },
+  {
+    "transactionId": "T143",
+    "customerId": "C003",
+    "customerName": "Carol Zhang",
+    "purchaseDate": "2026-04-22",
+    "productPurchased": "USB-C Hub",
+    "price": 69.32
+  },
+  {
+    "transactionId": "T144",
+    "customerId": "C004",
+    "customerName": "David Osei",
+    "purchaseDate": "2026-04-22",
+    "productPurchased": "Laptop Stand",
+    "price": 74.63
+  },
+  {
+    "transactionId": "T145",
+    "customerId": "C005",
+    "customerName": "Emma Clarke",
+    "purchaseDate": "2026-04-22",
+    "productPurchased": "Webcam",
+    "price": 84.94
+  },
+  {
+    "transactionId": "T146",
+    "customerId": "C006",
+    "customerName": "Felipe Santos",
+    "purchaseDate": "2026-04-23",
+    "productPurchased": "Noise Cancelling Headphones",
+    "price": 125.25
+  },
+  {
+    "transactionId": "T147",
+    "customerId": "C007",
+    "customerName": "Gina Patel",
+    "purchaseDate": "2026-04-23",
+    "productPurchased": "Monitor",
+    "price": 175.56
+  },
+  {
+    "transactionId": "T148",
+    "customerId": "C008",
+    "customerName": "Henry Lee",
+    "purchaseDate": "2026-04-23",
+    "productPurchased": "Cable Management Kit",
+    "price": 31.86
+  },
+  {
+    "transactionId": "T149",
+    "customerId": "C009",
+    "customerName": "Isabel Cole",
+    "purchaseDate": "2026-04-24",
+    "productPurchased": "Portable SSD",
+    "price": 106.18
+  },
+  {
+    "transactionId": "T150",
+    "customerId": "C010",
+    "customerName": "Jacob Flynn",
+    "purchaseDate": "2026-04-24",
+    "productPurchased": "Gaming Mouse Pad",
+    "price": 21.47
+  },
+  {
+    "transactionId": "T151",
+    "customerId": "C011",
+    "customerName": "Katrina Novak",
+    "purchaseDate": "2026-04-24",
+    "productPurchased": "Desk Lamp",
+    "price": 66.8
+  },
+  {
+    "transactionId": "T152",
+    "customerId": "C012",
+    "customerName": "Liam Brooks",
+    "purchaseDate": "2026-04-25",
+    "productPurchased": "Ergonomic Mouse",
+    "price": 72.11
+  },
+  {
+    "transactionId": "T153",
+    "customerId": "C013",
+    "customerName": "Maya Rivera",
+    "purchaseDate": "2026-04-25",
+    "productPurchased": "Laptop Sleeve",
+    "price": 31.41
+  },
+  {
+    "transactionId": "T154",
+    "customerId": "C014",
+    "customerName": "Noah Kim",
+    "purchaseDate": "2026-04-26",
+    "productPurchased": "Surge Protector",
+    "price": 35.72
+  },
+  {
+    "transactionId": "T155",
+    "customerId": "C015",
+    "customerName": "Olivia Grant",
+    "purchaseDate": "2026-04-26",
+    "productPurchased": "Bluetooth Speaker",
+    "price": 78.04
+  },
+  {
+    "transactionId": "T156",
+    "customerId": "C016",
+    "customerName": "Paul Chen",
+    "purchaseDate": "2026-04-26",
+    "productPurchased": "Wireless Charger",
+    "price": 38.34
+  },
+  {
+    "transactionId": "T157",
+    "customerId": "C017",
+    "customerName": "Quinn Reid",
+    "purchaseDate": "2026-04-27",
+    "productPurchased": "Docking Station",
+    "price": 128.66
+  },
+  {
+    "transactionId": "T158",
+    "customerId": "C018",
+    "customerName": "Rina Shah",
+    "purchaseDate": "2026-04-27",
+    "productPurchased": "Keyboard Wrist Rest",
+    "price": 27.95
+  },
+  {
+    "transactionId": "T159",
+    "customerId": "C019",
+    "customerName": "Sam Torres",
+    "purchaseDate": "2026-04-27",
+    "productPurchased": "Headset Stand",
+    "price": 39.27
+  },
+  {
+    "transactionId": "T160",
+    "customerId": "C020",
+    "customerName": "Tara Bennett",
+    "purchaseDate": "2026-04-28",
+    "productPurchased": "Laptop Cooling Pad",
+    "price": 29.58
+  },
+  {
+    "transactionId": "T161",
+    "customerId": "C001",
+    "customerName": "Alice Martin",
+    "purchaseDate": "2026-04-28",
+    "productPurchased": "Wireless Mouse",
+    "price": 69.9
+  },
+  {
+    "transactionId": "T162",
+    "customerId": "C002",
+    "customerName": "Bob Sharma",
+    "purchaseDate": "2026-04-28",
+    "productPurchased": "Mechanical Keyboard",
+    "price": 120.21
+  },
+  {
+    "transactionId": "T163",
+    "customerId": "C003",
+    "customerName": "Carol Zhang",
+    "purchaseDate": "2026-04-29",
+    "productPurchased": "USB-C Hub",
+    "price": 75.52
+  },
+  {
+    "transactionId": "T164",
+    "customerId": "C004",
+    "customerName": "David Osei",
+    "purchaseDate": "2026-04-29",
+    "productPurchased": "Laptop Stand",
+    "price": 80.83
+  },
+  {
+    "transactionId": "T165",
+    "customerId": "C005",
+    "customerName": "Emma Clarke",
+    "purchaseDate": "2026-04-29",
+    "productPurchased": "Webcam",
+    "price": 91.14
+  },
+  {
+    "transactionId": "T166",
+    "customerId": "C006",
+    "customerName": "Felipe Santos",
+    "purchaseDate": "2026-04-30",
+    "productPurchased": "Noise Cancelling Headphones",
+    "price": 131.45
+  },
+  {
+    "transactionId": "T167",
+    "customerId": "C007",
+    "customerName": "Gina Patel",
+    "purchaseDate": "2026-04-30",
+    "productPurchased": "Monitor",
+    "price": 181.76
+  },
+  {
+    "transactionId": "T168",
+    "customerId": "C008",
+    "customerName": "Henry Lee",
+    "purchaseDate": "2026-05-01",
+    "productPurchased": "Cable Management Kit",
+    "price": 38.06
+  },
+  {
+    "transactionId": "T169",
+    "customerId": "C009",
+    "customerName": "Isabel Cole",
+    "purchaseDate": "2026-05-01",
+    "productPurchased": "Portable SSD",
+    "price": 112.38
+  },
+  {
+    "transactionId": "T170",
+    "customerId": "C010",
+    "customerName": "Jacob Flynn",
+    "purchaseDate": "2026-05-01",
+    "productPurchased": "Gaming Mouse Pad",
+    "price": 27.67
+  },
+  {
+    "transactionId": "T171",
+    "customerId": "C011",
+    "customerName": "Katrina Novak",
+    "purchaseDate": "2026-05-02",
+    "productPurchased": "Desk Lamp",
+    "price": 73.0
+  },
+  {
+    "transactionId": "T172",
+    "customerId": "C012",
+    "customerName": "Liam Brooks",
+    "purchaseDate": "2026-05-02",
+    "productPurchased": "Ergonomic Mouse",
+    "price": 78.31
+  },
+  {
+    "transactionId": "T173",
+    "customerId": "C013",
+    "customerName": "Maya Rivera",
+    "purchaseDate": "2026-05-02",
+    "productPurchased": "Laptop Sleeve",
+    "price": 37.61
+  },
+  {
+    "transactionId": "T174",
+    "customerId": "C014",
+    "customerName": "Noah Kim",
+    "purchaseDate": "2026-05-03",
+    "productPurchased": "Surge Protector",
+    "price": 41.92
+  },
+  {
+    "transactionId": "T175",
+    "customerId": "C015",
+    "customerName": "Olivia Grant",
+    "purchaseDate": "2026-05-03",
+    "productPurchased": "Bluetooth Speaker",
+    "price": 84.24
+  },
+  {
+    "transactionId": "T176",
+    "customerId": "C016",
+    "customerName": "Paul Chen",
+    "purchaseDate": "2026-05-03",
+    "productPurchased": "Wireless Charger",
+    "price": 44.54
+  },
+  {
+    "transactionId": "T177",
+    "customerId": "C017",
+    "customerName": "Quinn Reid",
+    "purchaseDate": "2026-05-04",
+    "productPurchased": "Docking Station",
+    "price": 134.86
+  },
+  {
+    "transactionId": "T178",
+    "customerId": "C018",
+    "customerName": "Rina Shah",
+    "purchaseDate": "2026-05-04",
+    "productPurchased": "Keyboard Wrist Rest",
+    "price": 17.14
+  },
+  {
+    "transactionId": "T179",
+    "customerId": "C019",
+    "customerName": "Sam Torres",
+    "purchaseDate": "2026-05-05",
+    "productPurchased": "Headset Stand",
+    "price": 20.46
+  },
+  {
+    "transactionId": "T180",
+    "customerId": "C020",
+    "customerName": "Tara Bennett",
+    "purchaseDate": "2026-05-05",
+    "productPurchased": "Laptop Cooling Pad",
+    "price": 35.78
+  },
+  {
+    "transactionId": "T181",
+    "customerId": "C001",
+    "customerName": "Alice Martin",
+    "purchaseDate": "2026-05-05",
+    "productPurchased": "Wireless Mouse",
+    "price": 76.1
+  },
+  {
+    "transactionId": "T182",
+    "customerId": "C002",
+    "customerName": "Bob Sharma",
+    "purchaseDate": "2026-05-06",
+    "productPurchased": "Mechanical Keyboard",
+    "price": 126.41
+  },
+  {
+    "transactionId": "T183",
+    "customerId": "C003",
+    "customerName": "Carol Zhang",
+    "purchaseDate": "2026-05-06",
+    "productPurchased": "USB-C Hub",
+    "price": 81.72
+  },
+  {
+    "transactionId": "T184",
+    "customerId": "C004",
+    "customerName": "David Osei",
+    "purchaseDate": "2026-05-06",
+    "productPurchased": "Laptop Stand",
+    "price": 87.03
+  },
+  {
+    "transactionId": "T185",
+    "customerId": "C005",
+    "customerName": "Emma Clarke",
+    "purchaseDate": "2026-05-07",
+    "productPurchased": "Webcam",
+    "price": 97.34
+  },
+  {
+    "transactionId": "T186",
+    "customerId": "C006",
+    "customerName": "Felipe Santos",
+    "purchaseDate": "2026-05-07",
+    "productPurchased": "Noise Cancelling Headphones",
+    "price": 137.65
+  },
+  {
+    "transactionId": "T187",
+    "customerId": "C007",
+    "customerName": "Gina Patel",
+    "purchaseDate": "2026-05-08",
+    "productPurchased": "Monitor",
+    "price": 187.96
+  },
+  {
+    "transactionId": "T188",
+    "customerId": "C008",
+    "customerName": "Henry Lee",
+    "purchaseDate": "2026-05-08",
+    "productPurchased": "Cable Management Kit",
+    "price": 17.25
+  },
+  {
+    "transactionId": "T189",
+    "customerId": "C009",
+    "customerName": "Isabel Cole",
+    "purchaseDate": "2026-05-08",
+    "productPurchased": "Portable SSD",
+    "price": 118.58
+  },
+  {
+    "transactionId": "T190",
+    "customerId": "C010",
+    "customerName": "Jacob Flynn",
+    "purchaseDate": "2026-05-09",
+    "productPurchased": "Gaming Mouse Pad",
+    "price": 33.87
+  },
+  {
+    "transactionId": "T191",
+    "customerId": "C011",
+    "customerName": "Katrina Novak",
+    "purchaseDate": "2026-05-09",
+    "productPurchased": "Desk Lamp",
+    "price": 79.2
+  },
+  {
+    "transactionId": "T192",
+    "customerId": "C012",
+    "customerName": "Liam Brooks",
+    "purchaseDate": "2026-05-09",
+    "productPurchased": "Ergonomic Mouse",
+    "price": 84.51
+  },
+  {
+    "transactionId": "T193",
+    "customerId": "C013",
+    "customerName": "Maya Rivera",
+    "purchaseDate": "2026-05-10",
+    "productPurchased": "Laptop Sleeve",
+    "price": 43.81
+  },
+  {
+    "transactionId": "T194",
+    "customerId": "C014",
+    "customerName": "Noah Kim",
+    "purchaseDate": "2026-05-10",
+    "productPurchased": "Surge Protector",
+    "price": 48.12
+  },
+  {
+    "transactionId": "T195",
+    "customerId": "C015",
+    "customerName": "Olivia Grant",
+    "purchaseDate": "2026-05-11",
+    "productPurchased": "Bluetooth Speaker",
+    "price": 90.44
+  },
+  {
+    "transactionId": "T196",
+    "customerId": "C016",
+    "customerName": "Paul Chen",
+    "purchaseDate": "2026-05-11",
+    "productPurchased": "Wireless Charger",
+    "price": 20.73
+  },
+  {
+    "transactionId": "T197",
+    "customerId": "C017",
+    "customerName": "Quinn Reid",
+    "purchaseDate": "2026-05-11",
+    "productPurchased": "Docking Station",
+    "price": 141.06
+  },
+  {
+    "transactionId": "T198",
+    "customerId": "C018",
+    "customerName": "Rina Shah",
+    "purchaseDate": "2026-05-12",
+    "productPurchased": "Keyboard Wrist Rest",
+    "price": 23.34
+  },
+  {
+    "transactionId": "T199",
+    "customerId": "C019",
+    "customerName": "Sam Torres",
+    "purchaseDate": "2026-05-12",
+    "productPurchased": "Headset Stand",
+    "price": 26.66
+  },
+  {
+    "transactionId": "T200",
+    "customerId": "C020",
+    "customerName": "Tara Bennett",
+    "purchaseDate": "2026-05-12",
+    "productPurchased": "Laptop Cooling Pad",
+    "price": 41.98
+  },
+  {
+    "transactionId": "T201",
+    "customerId": "C001",
+    "customerName": "Alice Martin",
+    "purchaseDate": "2026-05-13",
+    "productPurchased": "Wireless Mouse",
+    "price": 22.29
+  },
+  {
+    "transactionId": "T202",
+    "customerId": "C002",
+    "customerName": "Bob Sharma",
+    "purchaseDate": "2026-05-13",
+    "productPurchased": "Mechanical Keyboard",
+    "price": 132.61
+  },
+  {
+    "transactionId": "T203",
+    "customerId": "C003",
+    "customerName": "Carol Zhang",
+    "purchaseDate": "2026-05-14",
+    "productPurchased": "USB-C Hub",
+    "price": 87.92
+  },
+  {
+    "transactionId": "T204",
+    "customerId": "C004",
+    "customerName": "David Osei",
+    "purchaseDate": "2026-05-14",
+    "productPurchased": "Laptop Stand",
+    "price": 93.23
+  },
+  {
+    "transactionId": "T205",
+    "customerId": "C005",
+    "customerName": "Emma Clarke",
+    "purchaseDate": "2026-05-14",
+    "productPurchased": "Webcam",
+    "price": 103.54
+  },
+  {
+    "transactionId": "T206",
+    "customerId": "C006",
+    "customerName": "Felipe Santos",
+    "purchaseDate": "2026-05-15",
+    "productPurchased": "Noise Cancelling Headphones",
+    "price": 143.85
+  },
+  {
+    "transactionId": "T207",
+    "customerId": "C007",
+    "customerName": "Gina Patel",
+    "purchaseDate": "2026-05-15",
+    "productPurchased": "Monitor",
+    "price": 194.16
+  },
+  {
+    "transactionId": "T208",
+    "customerId": "C008",
+    "customerName": "Henry Lee",
+    "purchaseDate": "2026-05-15",
+    "productPurchased": "Cable Management Kit",
+    "price": 23.45
+  },
+  {
+    "transactionId": "T209",
+    "customerId": "C009",
+    "customerName": "Isabel Cole",
+    "purchaseDate": "2026-05-16",
+    "productPurchased": "Portable SSD",
+    "price": 124.78
+  },
+  {
+    "transactionId": "T210",
+    "customerId": "C010",
+    "customerName": "Jacob Flynn",
+    "purchaseDate": "2026-05-16",
+    "productPurchased": "Gaming Mouse Pad",
+    "price": 20.06
+  },
+  {
+    "transactionId": "T211",
+    "customerId": "C011",
+    "customerName": "Katrina Novak",
+    "purchaseDate": "2026-05-17",
+    "productPurchased": "Desk Lamp",
+    "price": 25.39
+  },
+  {
+    "transactionId": "T212",
+    "customerId": "C012",
+    "customerName": "Liam Brooks",
+    "purchaseDate": "2026-05-17",
+    "productPurchased": "Ergonomic Mouse",
+    "price": 90.71
+  },
+  {
+    "transactionId": "T213",
+    "customerId": "C013",
+    "customerName": "Maya Rivera",
+    "purchaseDate": "2026-05-17",
+    "productPurchased": "Laptop Sleeve",
+    "price": 17.0
+  },
+  {
+    "transactionId": "T214",
+    "customerId": "C014",
+    "customerName": "Noah Kim",
+    "purchaseDate": "2026-05-18",
+    "productPurchased": "Surge Protector",
+    "price": 23.31
+  },
+  {
+    "transactionId": "T215",
+    "customerId": "C015",
+    "customerName": "Olivia Grant",
+    "purchaseDate": "2026-05-18",
+    "productPurchased": "Bluetooth Speaker",
+    "price": 96.64
+  },
+  {
+    "transactionId": "T216",
+    "customerId": "C016",
+    "customerName": "Paul Chen",
+    "purchaseDate": "2026-05-18",
+    "productPurchased": "Wireless Charger",
+    "price": 26.93
+  },
+  {
+    "transactionId": "T217",
+    "customerId": "C017",
+    "customerName": "Quinn Reid",
+    "purchaseDate": "2026-05-19",
+    "productPurchased": "Docking Station",
+    "price": 147.26
+  },
+  {
+    "transactionId": "T218",
+    "customerId": "C018",
+    "customerName": "Rina Shah",
+    "purchaseDate": "2026-05-19",
+    "productPurchased": "Keyboard Wrist Rest",
+    "price": 29.54
+  },
+  {
+    "transactionId": "T219",
+    "customerId": "C019",
+    "customerName": "Sam Torres",
+    "purchaseDate": "2026-05-20",
+    "productPurchased": "Headset Stand",
+    "price": 32.86
+  },
+  {
+    "transactionId": "T220",
+    "customerId": "C020",
+    "customerName": "Tara Bennett",
+    "purchaseDate": "2026-05-20",
+    "productPurchased": "Laptop Cooling Pad",
+    "price": 48.18
+  },
+  {
+    "transactionId": "T221",
+    "customerId": "C001",
+    "customerName": "Alice Martin",
+    "purchaseDate": "2026-05-20",
+    "productPurchased": "Wireless Mouse",
+    "price": 28.49
+  },
+  {
+    "transactionId": "T222",
+    "customerId": "C002",
+    "customerName": "Bob Sharma",
+    "purchaseDate": "2026-05-21",
+    "productPurchased": "Mechanical Keyboard",
+    "price": 138.81
+  },
+  {
+    "transactionId": "T223",
+    "customerId": "C003",
+    "customerName": "Carol Zhang",
+    "purchaseDate": "2026-05-21",
+    "productPurchased": "USB-C Hub",
+    "price": 29.11
+  },
+  {
+    "transactionId": "T224",
+    "customerId": "C004",
+    "customerName": "David Osei",
+    "purchaseDate": "2026-05-21",
+    "productPurchased": "Laptop Stand",
+    "price": 99.43
+  },
+  {
+    "transactionId": "T225",
+    "customerId": "C005",
+    "customerName": "Emma Clarke",
+    "purchaseDate": "2026-05-22",
+    "productPurchased": "Webcam",
+    "price": 109.74
+  },
+  {
+    "transactionId": "T226",
+    "customerId": "C006",
+    "customerName": "Felipe Santos",
+    "purchaseDate": "2026-05-22",
+    "productPurchased": "Noise Cancelling Headphones",
+    "price": 150.05
+  },
+  {
+    "transactionId": "T227",
+    "customerId": "C007",
+    "customerName": "Gina Patel",
+    "purchaseDate": "2026-05-23",
+    "productPurchased": "Monitor",
+    "price": 200.36
+  },
+  {
+    "transactionId": "T228",
+    "customerId": "C008",
+    "customerName": "Henry Lee",
+    "purchaseDate": "2026-05-23",
+    "productPurchased": "Cable Management Kit",
+    "price": 29.65
+  },
+  {
+    "transactionId": "T229",
+    "customerId": "C009",
+    "customerName": "Isabel Cole",
+    "purchaseDate": "2026-05-23",
+    "productPurchased": "Portable SSD",
+    "price": 130.98
+  },
+  {
+    "transactionId": "T230",
+    "customerId": "C010",
+    "customerName": "Jacob Flynn",
+    "purchaseDate": "2026-05-24",
+    "productPurchased": "Gaming Mouse Pad",
+    "price": 26.26
+  },
+  {
+    "transactionId": "T231",
+    "customerId": "C011",
+    "customerName": "Katrina Novak",
+    "purchaseDate": "2026-05-24",
+    "productPurchased": "Desk Lamp",
+    "price": 31.59
+  },
+  {
+    "transactionId": "T232",
+    "customerId": "C012",
+    "customerName": "Liam Brooks",
+    "purchaseDate": "2026-05-24",
+    "productPurchased": "Ergonomic Mouse",
+    "price": 96.91
+  },
+  {
+    "transactionId": "T233",
+    "customerId": "C013",
+    "customerName": "Maya Rivera",
+    "purchaseDate": "2026-05-25",
+    "productPurchased": "Laptop Sleeve",
+    "price": 23.2
+  },
+  {
+    "transactionId": "T234",
+    "customerId": "C014",
+    "customerName": "Noah Kim",
+    "purchaseDate": "2026-05-25",
+    "productPurchased": "Surge Protector",
+    "price": 29.51
+  },
+  {
+    "transactionId": "T235",
+    "customerId": "C015",
+    "customerName": "Olivia Grant",
+    "purchaseDate": "2026-05-26",
+    "productPurchased": "Bluetooth Speaker",
+    "price": 102.84
+  },
+  {
+    "transactionId": "T236",
+    "customerId": "C016",
+    "customerName": "Paul Chen",
+    "purchaseDate": "2026-05-26",
+    "productPurchased": "Wireless Charger",
+    "price": 33.13
+  },
+  {
+    "transactionId": "T237",
+    "customerId": "C017",
+    "customerName": "Quinn Reid",
+    "purchaseDate": "2026-05-26",
+    "productPurchased": "Docking Station",
+    "price": 153.46
+  },
+  {
+    "transactionId": "T238",
+    "customerId": "C018",
+    "customerName": "Rina Shah",
+    "purchaseDate": "2026-05-27",
+    "productPurchased": "Keyboard Wrist Rest",
+    "price": 18.73
+  },
+  {
+    "transactionId": "T239",
+    "customerId": "C019",
+    "customerName": "Sam Torres",
+    "purchaseDate": "2026-05-27",
+    "productPurchased": "Headset Stand",
+    "price": 39.06
+  },
+  {
+    "transactionId": "T240",
+    "customerId": "C020",
+    "customerName": "Tara Bennett",
+    "purchaseDate": "2026-05-27",
+    "productPurchased": "Laptop Cooling Pad",
+    "price": 54.38
+  },
+  {
+    "transactionId": "T241",
+    "customerId": "C001",
+    "customerName": "Alice Martin",
+    "purchaseDate": "2026-05-28",
+    "productPurchased": "Wireless Mouse",
+    "price": 34.69
+  },
+  {
+    "transactionId": "T242",
+    "customerId": "C002",
+    "customerName": "Bob Sharma",
+    "purchaseDate": "2026-05-28",
+    "productPurchased": "Mechanical Keyboard",
+    "price": 145.01
+  },
+  {
+    "transactionId": "T243",
+    "customerId": "C003",
+    "customerName": "Carol Zhang",
+    "purchaseDate": "2026-05-29",
+    "productPurchased": "USB-C Hub",
+    "price": 35.31
+  },
+  {
+    "transactionId": "T244",
+    "customerId": "C004",
+    "customerName": "David Osei",
+    "purchaseDate": "2026-05-29",
+    "productPurchased": "Laptop Stand",
+    "price": 105.63
+  },
+  {
+    "transactionId": "T245",
+    "customerId": "C005",
+    "customerName": "Emma Clarke",
+    "purchaseDate": "2026-05-29",
+    "productPurchased": "Webcam",
+    "price": 115.94
+  },
+  {
+    "transactionId": "T246",
+    "customerId": "C006",
+    "customerName": "Felipe Santos",
+    "purchaseDate": "2026-05-30",
+    "productPurchased": "Noise Cancelling Headphones",
+    "price": 156.25
+  },
+  {
+    "transactionId": "T247",
+    "customerId": "C007",
+    "customerName": "Gina Patel",
+    "purchaseDate": "2026-05-30",
+    "productPurchased": "Monitor",
+    "price": 206.56
+  },
+  {
+    "transactionId": "T248",
+    "customerId": "C008",
+    "customerName": "Henry Lee",
+    "purchaseDate": "2026-05-30",
+    "productPurchased": "Cable Management Kit",
+    "price": 35.85
+  },
+  {
+    "transactionId": "T249",
+    "customerId": "C009",
+    "customerName": "Isabel Cole",
+    "purchaseDate": "2026-05-31",
+    "productPurchased": "Portable SSD",
+    "price": 137.18
+  },
+  {
+    "transactionId": "T250",
+    "customerId": "C010",
+    "customerName": "Jacob Flynn",
+    "purchaseDate": "2026-05-31",
+    "productPurchased": "Gaming Mouse Pad",
+    "price": 32.46
+  }
+]
