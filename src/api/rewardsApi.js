@@ -1,12 +1,12 @@
 import logger from '../utils/logger';
 
 const DATA_URL = '/data/transactions.json';
-let cachedTransactions = null;
+let transactionsData = null;
 let fetchPromise = null;
 
 export const fetchTransactions = () => {
-  if (cachedTransactions) {
-    return Promise.resolve(cachedTransactions);
+  if (transactionsData) {
+    return Promise.resolve(transactionsData);
   }
 
   if (fetchPromise) {
@@ -21,7 +21,7 @@ export const fetchTransactions = () => {
       return response.json();
     })
     .then((data) => {
-      cachedTransactions = data;
+      transactionsData = data;
       logger.info('fetchTransactions resolved', { count: data.length });
       return data;
     })
